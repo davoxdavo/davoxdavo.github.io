@@ -21,16 +21,16 @@
 
 <article id="en" lang="en">
   <h1>Privacy Policy</h1>
-  <p class="meta">AirPlayne Games · Last updated: 19 October 2026</p>
+  <p class="meta">AirPlayne Games · Last updated: 2 December 2026</p>
 
   <div class="card">
     <h2>In short</h2>
     <ul>
-      <li>The app has no accounts and no ads, and does not track you across apps or websites.</li>
+      <li>The app has no accounts and does not ask to track you across apps or websites. Phones on free play see ads from Google AdMob; subscribers never do.</li>
       <li>Your display name, chat messages and game moves travel directly between the connected phones and are stored only on those phones.</li>
       <li>The app sends anonymous usage statistics to Google Firebase to improve the app. They are tied to a random app identifier, not to your name.</li>
       <li>Payments are handled by the App Store. We never see your payment details.</li>
-      <li>We do not sell your data or share it for advertising.</li>
+      <li>We do not sell your data. Google AdMob receives device and ad data only to show and measure its ads (section 4a).</li>
     </ul>
   </div>
 
@@ -42,15 +42,19 @@
   <p>The app also keeps on your phone how much free play time you have used, your settings, and whether you have redeemed a promo code. The free-play record is stored in the phone's keychain so it survives reinstalling; it is not sent to us.</p>
 
   <h2>3. What the app sends to Google Firebase</h2>
-  <p>When the phone has internet, the app uses Google Firebase, a service of Google LLC, for two things:</p>
+  <p>When the phone has internet, the app uses Google Firebase, a service of Google LLC, for three things:</p>
   <h3>Firebase Analytics (anonymous usage events)</h3>
   <ul>
     <li>a game was started: which game, the mode (together or against the computer), the number of players and the level;</li>
     <li>a game ended: which game, how long it lasted and the result;</li>
     <li>free play ran out, and where the subscription screen was shown;</li>
-    <li>a subscription was bought (which plan) or a promo code was redeemed (the code and the number of days).</li>
+    <li>a subscription was bought (which plan) or a promo code was redeemed (the code and the number of days);</li>
+    <li>how connecting went: a phone joined or dropped out of a room, a connection failed, or Local Network or Bluetooth is switched off (with the number of phones in the room);</li>
+    <li>the first-launch setup was finished (the chosen language, and whether a name was entered, not the name itself).</li>
   </ul>
   <p>Firebase Analytics also records standard technical data: a random app-instance identifier created on install, device model, iOS and app version, language, sessions and engagement time, and an approximate country or region that Google derives from the IP address. The app does not use the advertising identifier (IDFA), does not ask for tracking permission, and does not send your name, chat or game content.</p>
+  <h3>Firebase Crashlytics (crash reports)</h3>
+  <p>If the app crashes, it sends a crash report the next time the phone has internet: where in the app's code it crashed, the device model, iOS and app version, and the random app-instance identifier. Crash reports contain no names, chat or game content, are not linked to you, and are used only to fix the crash.</p>
   <h3>Cloud Firestore (shared counters and promo codes)</h3>
   <ul>
     <li>When a game starts, the app adds one to a shared, anonymous counter for that game. The totals are used to show which games are popular.</li>
@@ -59,7 +63,10 @@
   <p>No identifier of you or your phone is stored with these counters.</p>
 
   <h2>4. Why we use this data</h2>
-  <p>To see which games people enjoy, find games that end too early or run too long, check that free play and the subscription screen work, run promo codes, and fix problems. We do not build profiles of people and do not use the data for advertising.</p>
+  <p>To see which games people enjoy, find games that end too early or run too long, check that free play and the subscription screen work, run promo codes, and fix problems. We do not build profiles of people and do not use this Firebase data for advertising.</p>
+
+  <h2>4a. Ads (Google AdMob)</h2>
+  <p>Phones without AirPlayne Unlimited see ads served by Google AdMob, a service of Google LLC: an ad when the app opens (at most once an hour, never during a game) and, only if you choose to watch them, short videos that earn extra free play. To show, cap and measure ads, AdMob receives the device's advertising-related data such as device and app information, an ad identifier where allowed, approximate location derived from the IP address, and how you interacted with the ad. The app does not ask for tracking permission, so the IDFA is not shared. In the EEA, the UK and Switzerland you are asked for consent first and can change your choice in Settings › Ad privacy choices. Google's use of this data is described at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Ads need internet; offline the app shows none.</p>
 
   <h2>5. Payments</h2>
   <p>AirPlayne Unlimited is bought and managed through the App Store. Apple processes the payment; the app only learns from Apple whether your subscription is active. We never see your card, your Apple ID or your billing address.</p>
@@ -68,13 +75,13 @@
   <p>The app asks for Bluetooth and Local Network access only to find and connect to nearby iPhones. It does not use your location, contacts, photos, camera or microphone.</p>
 
   <h2>7. Who processes the data</h2>
-  <p>Google (Firebase) processes the usage statistics and counters on our behalf; see <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>. Apple processes App Store payments under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Data may be processed on servers outside your country.</p>
+  <p>Google (Firebase) processes the usage statistics and counters on our behalf; see <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>. Google (AdMob) serves and measures ads on phones on free play as an independent controller; see <a href="https://policies.google.com/privacy">Google's privacy policy</a>. Apple processes App Store payments under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Data may be processed on servers outside your country.</p>
 
   <h2>8. How long data is kept</h2>
   <p>Event-level analytics data is deleted automatically by Google at the end of the retention period set in our Google Analytics settings (at most 14 months). Game counters and promo-code use counts are kept while the app is offered. Data on your phone stays until you delete the app.</p>
 
   <h2>9. Your choices and rights</h2>
-  <p>You can stop all data collection by deleting the app. Because the statistics are anonymous, we usually cannot link them to you, but you can write to us at any time to ask what we hold, or to ask us to delete or correct it, and we will help as far as we can. Depending on where you live (for example in the EU or the UK) you may also have the right to object and to complain to your data-protection authority.</p>
+  <p>You can stop all data collection by deleting the app. Subscribers see no ads, and where consent is asked you can change your ad choices in Settings › Ad privacy choices. Because the statistics are anonymous, we usually cannot link them to you, but you can write to us at any time to ask what we hold, or to ask us to delete or correct it, and we will help as far as we can. Depending on where you live (for example in the EU or the UK) you may also have the right to object and to complain to your data-protection authority.</p>
 
   <h2>10. Children</h2>
   <p>The app asks no one for personal information such as a name tied to an account, an email or a phone number, so it does not knowingly collect personal information from children.</p>
@@ -90,16 +97,16 @@
 
 <article id="hy" lang="hy">
   <h1>Գաղտնիության քաղաքականություն</h1>
-  <p class="meta">AirPlayne Games · Թարմացվել է՝ 19 հոկտեմբերի 2026</p>
+  <p class="meta">AirPlayne Games · Թարմացվել է՝ 2 դեկտեմբերի 2026</p>
 
   <div class="card">
     <h2>Համառոտ</h2>
     <ul>
-      <li>Հավելվածը հաշիվներ և գովազդ չունի և ձեզ չի հետևում այլ հավելվածներում կամ կայքերում։</li>
+      <li>Հավելվածը հաշիվներ չունի և թույլտվություն չի խնդրում ձեզ հետևելու այլ հավելվածներում կամ կայքերում։ Անվճար խաղի հեռախոսներում ցուցադրվում է Google AdMob-ի գովազդ, բաժանորդները գովազդ չեն տեսնում։</li>
       <li>Ձեր անունը, զրույցի հաղորդագրությունները և խաղի քայլերը փոխանցվում են անմիջապես միացած հեռախոսների միջև և պահվում են միայն այդ հեռախոսներում։</li>
       <li>Հավելվածը Google Firebase-ին ուղարկում է անանուն օգտագործման վիճակագրություն՝ հավելվածը բարելավելու համար։ Այն կապված է պատահական նույնացուցիչի, ոչ թե ձեր անվան հետ։</li>
       <li>Վճարումները կատարում է App Store-ը. մենք երբեք չենք տեսնում ձեր վճարային տվյալները։</li>
-      <li>Մենք ձեր տվյալները չենք վաճառում և չենք փոխանցում գովազդի համար։</li>
+      <li>Մենք ձեր տվյալները չենք վաճառում։ Google AdMob-ը ստանում է սարքի և գովազդի տվյալներ միայն իր գովազդը ցուցադրելու և չափելու համար (բաժին 4ա)։</li>
     </ul>
   </div>
 
@@ -111,15 +118,19 @@
   <p>Հավելվածը ձեր հեռախոսում պահում է նաև, թե որքան անվճար խաղաժամ եք օգտագործել, ձեր կարգավորումները և արդյոք պրոմո կոդ եք օգտագործել։ Անվճար խաղի գրառումը պահվում է հեռախոսի keychain-ում, որպեսզի պահպանվի վերատեղադրելիս. այն մեզ չի ուղարկվում։</p>
 
   <h2>3. Ինչ է հավելվածն ուղարկում Google Firebase-ին</h2>
-  <p>Երբ հեռախոսն ինտերնետ ունի, հավելվածն օգտագործում է Google Firebase-ը (Google LLC-ի ծառայություն) երկու նպատակով.</p>
+  <p>Երբ հեռախոսն ինտերնետ ունի, հավելվածն օգտագործում է Google Firebase-ը (Google LLC-ի ծառայություն) երեք նպատակով.</p>
   <h3>Firebase Analytics (անանուն օգտագործման իրադարձություններ)</h3>
   <ul>
     <li>խաղ է սկսվել՝ որ խաղը, ռեժիմը (միասին կամ համակարգչի դեմ), խաղացողների թիվը և մակարդակը.</li>
     <li>խաղ է ավարտվել՝ որ խաղը, որքան է տևել և արդյունքը.</li>
     <li>անվճար խաղաժամը սպառվել է, և որտեղ է ցուցադրվել բաժանորդագրության էկրանը.</li>
-    <li>գնվել է բաժանորդագրություն (որ փաթեթը) կամ օգտագործվել է պրոմո կոդ (կոդը և օրերի թիվը)։</li>
+    <li>գնվել է բաժանորդագրություն (որ փաթեթը) կամ օգտագործվել է պրոմո կոդ (կոդը և օրերի թիվը).</li>
+    <li>ինչպես է անցել միացումը՝ հեռախոսը միացել է սենյակին կամ դուրս է եկել, միացումը ձախողվել է, կամ Local Network-ը կամ Bluetooth-ն անջատված է (սենյակի հեռախոսների թվով).</li>
+    <li>առաջին գործարկման կարգավորումն ավարտվել է (ընտրված լեզուն և արդյոք անուն է մուտքագրվել, բայց ոչ անունը)։</li>
   </ul>
   <p>Firebase Analytics-ը գրանցում է նաև ստանդարտ տեխնիկական տվյալներ՝ տեղադրելիս ստեղծված պատահական նույնացուցիչ, սարքի մոդել, iOS-ի և հավելվածի տարբերակ, լեզու, սեսիաներ և ակտիվության տևողություն, ինչպես նաև մոտավոր երկիր կամ տարածաշրջան, որը Google-ը որոշում է IP հասցեից։ Հավելվածը չի օգտագործում գովազդային նույնացուցիչը (IDFA), հետևելու թույլտվություն չի խնդրում և չի ուղարկում ձեր անունը, զրույցը կամ խաղի բովանդակությունը։</p>
+  <h3>Firebase Crashlytics (վթարների հաշվետվություններ)</h3>
+  <p>Եթե հավելվածը վթարի է ենթարկվում, հաջորդ անգամ, երբ հեռախոսն ինտերնետ ունենա, այն ուղարկում է վթարի հաշվետվություն՝ հավելվածի կոդի որ մասում է դա տեղի ունեցել, սարքի մոդելը, iOS-ի և հավելվածի տարբերակը և հավելվածի պատահական նույնացուցիչը։ Հաշվետվությունները չեն պարունակում անուններ, զրույց կամ խաղի բովանդակություն, կապված չեն ձեզ հետ և օգտագործվում են միայն վթարն ուղղելու համար։</p>
   <h3>Cloud Firestore (ընդհանուր հաշվիչներ և պրոմո կոդեր)</h3>
   <ul>
     <li>Խաղը սկսելիս հավելվածը մեկով ավելացնում է այդ խաղի ընդհանուր, անանուն հաշվիչը։ Ընդհանուր թվերը ցույց են տալիս, թե որ խաղերն են սիրված։</li>
@@ -128,7 +139,10 @@
   <p>Այս հաշվիչների հետ ձեր կամ ձեր հեռախոսի որևէ նույնացուցիչ չի պահվում։</p>
 
   <h2>4. Ինչու ենք օգտագործում այս տվյալները</h2>
-  <p>Որպեսզի տեսնենք, թե որ խաղերն են դուր գալիս, գտնենք շատ արագ ավարտվող կամ շատ երկար տևող խաղերը, ստուգենք, որ անվճար խաղը և բաժանորդագրության էկրանն աշխատում են, սպասարկենք պրոմո կոդերը և ուղղենք խնդիրները։ Մենք մարդկանց պրոֆիլներ չենք կազմում և տվյալները գովազդի համար չենք օգտագործում։</p>
+  <p>Որպեսզի տեսնենք, թե որ խաղերն են դուր գալիս, գտնենք շատ արագ ավարտվող կամ շատ երկար տևող խաղերը, ստուգենք, որ անվճար խաղը և բաժանորդագրության էկրանն աշխատում են, սպասարկենք պրոմո կոդերը և ուղղենք խնդիրները։ Մենք մարդկանց պրոֆիլներ չենք կազմում և Firebase-ի այս տվյալները գովազդի համար չենք օգտագործում։</p>
+
+  <h2>4ա. Գովազդ (Google AdMob)</h2>
+  <p>AirPlayne Unlimited չունեցող հեռախոսներում ցուցադրվում է Google AdMob-ի (Google LLC-ի ծառայություն) գովազդ՝ մեկը հավելվածը բացելիս (ժամը մեկից ոչ ավելի, երբեք խաղի ընթացքում) և, միայն եթե ինքներդ ընտրեք, կարճ տեսանյութեր, որոնք լրացուցիչ անվճար խաղ են տալիս։ Գովազդը ցուցադրելու, սահմանափակելու և չափելու համար AdMob-ը ստանում է գովազդի հետ կապված տվյալներ, օրինակ՝ սարքի և հավելվածի տեղեկություններ, գովազդային նույնացուցիչ (որտեղ թույլատրված է), IP հասցեից որոշված մոտավոր տեղադրություն և թե ինչպես եք փոխազդել գովազդի հետ։ Հավելվածը հետևելու թույլտվություն չի խնդրում, ուստի IDFA-ն չի փոխանցվում։ ԵՏՏ-ում, Միացյալ Թագավորությունում և Շվեյցարիայում նախ ձեր համաձայնությունն է հարցվում, որը կարող եք փոխել Կարգավորումներ › Գովազդի գաղտնիության ընտրություն բաժնում։ Google-ի կողմից այս տվյալների օգտագործումը նկարագրված է <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a> էջում։ Գովազդի համար պետք է ինտերնետ. առանց ինտերնետի հավելվածը գովազդ չի ցուցադրում։</p>
 
   <h2>5. Վճարումներ</h2>
   <p>AirPlayne Unlimited-ը գնվում և կառավարվում է App Store-ի միջոցով։ Վճարը մշակում է Apple-ը. հավելվածը Apple-ից իմանում է միայն՝ արդյոք ձեր բաժանորդագրությունն ակտիվ է։ Մենք երբեք չենք տեսնում ձեր քարտը, Apple ID-ն կամ վճարման հասցեն։</p>
@@ -137,13 +151,13 @@
   <p>Հավելվածը Bluetooth-ի և Տեղական ցանցի թույլտվություն է խնդրում միայն մոտակա iPhone-ները գտնելու և դրանց միանալու համար։ Այն չի օգտագործում ձեր գտնվելու վայրը, կոնտակտները, լուսանկարները, տեսախցիկը կամ խոսափողը։</p>
 
   <h2>7. Ով է մշակում տվյալները</h2>
-  <p>Google-ը (Firebase) մեր անունից մշակում է օգտագործման վիճակագրությունը և հաշվիչները. տե՛ս <a href="https://firebase.google.com/support/privacy">Firebase-ի գաղտնիությունը և անվտանգությունը</a>։ Apple-ը մշակում է App Store-ի վճարումները՝ <a href="https://www.apple.com/legal/privacy/">Apple-ի գաղտնիության քաղաքականությամբ</a>։ Տվյալները կարող են մշակվել ձեր երկրից դուրս գտնվող սերվերներում։</p>
+  <p>Google-ը (Firebase) մեր անունից մշակում է օգտագործման վիճակագրությունը և հաշվիչները. տե՛ս <a href="https://firebase.google.com/support/privacy">Firebase-ի գաղտնիությունը և անվտանգությունը</a>։ Google-ը (AdMob) անվճար խաղի հեռախոսներում ցուցադրում և չափում է գովազդը՝ որպես անկախ վերահսկիչ. տե՛ս <a href="https://policies.google.com/privacy">Google-ի գաղտնիության քաղաքականությունը</a>։ Apple-ը մշակում է App Store-ի վճարումները՝ <a href="https://www.apple.com/legal/privacy/">Apple-ի գաղտնիության քաղաքականությամբ</a>։ Տվյալները կարող են մշակվել ձեր երկրից դուրս գտնվող սերվերներում։</p>
 
   <h2>8. Որքան են պահվում տվյալները</h2>
   <p>Վերլուծական իրադարձությունների տվյալները Google-ն ինքնաբերաբար ջնջում է մեր Google Analytics-ի կարգավորումներում սահմանված ժամկետից հետո (առավելագույնը 14 ամիս)։ Խաղերի հաշվիչները և պրոմո կոդերի օգտագործումների թիվը պահվում են, քանի դեռ հավելվածը հասանելի է։ Ձեր հեռախոսի տվյալները մնում են, մինչև ջնջեք հավելվածը։</p>
 
   <h2>9. Ձեր ընտրությունը և իրավունքները</h2>
-  <p>Տվյալների ամբողջ հավաքումը կարող եք դադարեցնել՝ ջնջելով հավելվածը։ Քանի որ վիճակագրությունն անանուն է, սովորաբար մենք չենք կարող այն կապել ձեզ հետ, բայց ցանկացած պահի կարող եք գրել մեզ՝ իմանալու, թե ինչ տվյալներ ունենք, կամ խնդրելու ջնջել կամ ուղղել դրանք, և մենք կօգնենք որքան հնարավոր է։ Կախված ձեր բնակության վայրից (օրինակ՝ ԵՄ կամ Միացյալ Թագավորություն)՝ կարող եք նաև առարկել և բողոքել տվյալների պաշտպանության մարմնին։</p>
+  <p>Տվյալների ամբողջ հավաքումը կարող եք դադարեցնել՝ ջնջելով հավելվածը։ Բաժանորդները գովազդ չեն տեսնում, իսկ որտեղ համաձայնություն է հարցվում, գովազդի ընտրությունը կարող եք փոխել Կարգավորումներ › Գովազդի գաղտնիության ընտրություն բաժնում։ Քանի որ վիճակագրությունն անանուն է, սովորաբար մենք չենք կարող այն կապել ձեզ հետ, բայց ցանկացած պահի կարող եք գրել մեզ՝ իմանալու, թե ինչ տվյալներ ունենք, կամ խնդրելու ջնջել կամ ուղղել դրանք, և մենք կօգնենք որքան հնարավոր է։ Կախված ձեր բնակության վայրից (օրինակ՝ ԵՄ կամ Միացյալ Թագավորություն)՝ կարող եք նաև առարկել և բողոքել տվյալների պաշտպանության մարմնին։</p>
 
   <h2>10. Երեխաներ</h2>
   <p>Հավելվածը ոչ ոքից անձնական տվյալներ չի խնդրում (հաշվին կապված անուն, էլ. փոստ կամ հեռախոսահամար), ուստի գիտակցաբար երեխաներից անձնական տվյալներ չի հավաքում։</p>
