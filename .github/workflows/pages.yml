@@ -1,0 +1,33 @@
+# Publishes the site as it is in the repository (plain static files, no build).
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+          # .well-known/apple-app-site-association is needed by the apps' links.
+          include-hidden-files: true
+      - id: deployment
+        uses: actions/deploy-pages@v5
